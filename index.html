@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Academic Compass · Student workspace</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="shell">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand"><div class="brand-mark" id="brandMark"></div><div><strong>Academic Compass</strong><small>STUDENT WORKSPACE</small></div></div>
+      <div class="nav-label">WORKSPACE</div>
+      <nav id="navigation" aria-label="Main navigation"></nav>
+      <div class="side-bottom"><div class="side-line"></div><button class="side-profile" id="sideProfile"></button></div>
+    </aside>
+    <div class="workspace">
+      <header class="topbar">
+        <button id="menuButton" class="menu-button" aria-label="Toggle navigation">☰</button>
+        <div class="breadcrumb">Workspace <span>/</span> <strong id="crumb">Overview</strong></div>
+        <div class="top-right"><span id="today"></span><button id="profileButton" class="avatar" aria-label="Edit profile"></button></div>
+      </header>
+      <main id="main" tabindex="-1"><p>Loading your workspace…</p></main>
+    </div>
+  </div>
+  <dialog id="editor"><form id="editForm"><div class="dialog-head"><h2 id="dialogTitle"></h2><button type="button" id="closeDialog" class="icon-button" aria-label="Close">×</button></div><div id="formFields"></div><div class="dialog-actions"><button type="button" id="cancelDialog" class="secondary">Cancel</button><button class="primary" type="submit">Save changes</button></div><p id="formError" class="error" role="alert"></p></form></dialog>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <script type="module" src="/app.js"></script>
+</body>
+</html>
